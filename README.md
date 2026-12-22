@@ -15,4 +15,4 @@ End-to-end data quality audit, unit economics model, 12-question SQL/Python read
 - `m4_experiment.py` — SRM, balance, Welch t-tests/CIs, and weekly novelty readout
 - `app.py` — M5 interactive Streamlit dashboard
 - `m1_outputs/`, `m2_outputs/`, `m3_outputs/`, `m4_outputs/` — Exported CSV/Parquet summaries
-- `report.pdf` — Final executive report (M1 audit, Q1–Q12 table, M6 CFO memo, M7 AI judgment log, dashboard screenshots)
+- `report.pdf` (submitted separately) — Final executive report (M1 audit, Q1–Q12 table, M6 CFO memo, M7 AI judgment log, dashboard screenshots)
