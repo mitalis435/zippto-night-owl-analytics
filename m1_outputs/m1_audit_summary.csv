@@ -1,0 +1,6 @@
+step,rows_before,rows_after,delta,detail
+0_raw_orders,0,340249,340249,Initial orders.csv row count
+1_exact_duplicates,340249,339116,-1133,Removed 1133 exact duplicate rows
+2_city_normalization,339116,339116,0,Standardized 102281 city spelling/casing rows
+3_remove_test_orders,339116,338205,-911,Removed 911 test orders
+4_delivered_only,338205,319394,-18811,Filtered to status == DELIVERED

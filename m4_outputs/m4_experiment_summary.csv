@@ -1,0 +1,6 @@
+metric,free_mean,ctrl_mean,diff_free_minus_ctrl,ci95_lo,ci95_hi,rel_lift_pct,p_value
+Night conversion (any night order),0.2153,0.2118,0.0035,-0.0043,0.0114,1.67,0.3773
+Night orders per assigned user (frequency),0.7467,0.6501,0.0966,0.067,0.1262,14.85,1.661e-10
+Night GMV per assigned user,355.0855,308.5141,46.5714,32.0307,61.1121,15.1,3.473e-10
+Night CM (before store cost) per user,27.8211,40.2984,-12.4774,-14.1554,-10.7993,-30.96,5.503e-48
+Night AOV (among converters),473.893,474.338,-0.445,-6.4473,5.5572,-0.09,0.8845

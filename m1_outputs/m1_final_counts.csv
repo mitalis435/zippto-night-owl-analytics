@@ -1,0 +1,8 @@
+metric,value
+raw_rows,340249
+exact_duplicates_removed,1133
+test_orders_removed_post_exact_dedup,911
+delivered_order_id_dups_removed,2413
+total_duplicate_rows_removed_q10_candidate,3546
+raw_utc_rows_q11,102224
+delivered_orders_clean_q1,316981
