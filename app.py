@@ -6,7 +6,7 @@ import streamlit as st
 
 st.set_page_config(page_title="Zippto Night Owl Dashboard", layout="wide")
 
-DATA_DIR = Path(r"C:\zippto_night_owl")
+DATA_DIR = Path(r"C:\zippto_night_owl").resolve().parent
 M1_DIR = DATA_DIR / "m1_outputs"
 M2_DIR = DATA_DIR / "m2_outputs"
 M3_DIR = DATA_DIR / "m3_outputs"
